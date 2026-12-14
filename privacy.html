@@ -29,7 +29,8 @@
     h3 { font-size:1rem; margin:20px 0 6px; }
     p { margin:0 0 12px; }
     .meta, .lead, .muted { color:var(--muted); }
-    .meta { font-size:.86rem; }
+    .meta { display:flex; flex-wrap:wrap; gap:4px 16px; font-size:.86rem; }
+    .meta span { white-space:nowrap; }
     .overview { padding:22px 24px; border:1px solid var(--line); background:var(--card); border-radius:18px; }
     .overview p:last-child { margin:0; }
     nav { display:flex; gap:8px 20px; flex-wrap:wrap; padding:20px 0 30px; border-bottom:1px solid var(--line); }
@@ -61,7 +62,7 @@
       <p class="eyebrow">PRIVACY POLICY</p>
       <h1>隐私政策</h1>
       <p class="lead">了解你的追星记录保存在哪里，以及小Li会在什么情况下处理你提供的内容。</p>
-      <p class="meta">更新日期：<time datetime="2026-12-14">2026年12月14日</time> · 生效日期：<time datetime="2026-12-14">2026年12月14日</time></p>
+      <p class="meta"><span>更新日期：<time datetime="2026-12-14">2026年12月14日</time></span><span>生效日期：<time datetime="2026-12-14">2026年12月14日</time></span></p>
     </div>
     <div class="overview" role="note" aria-label="政策摘要">
       <p><strong>普通记录默认保存在本机。</strong>不注册账号也能使用本地记录功能，没有自动上传整个相册或整套个人档案的云同步。</p>
